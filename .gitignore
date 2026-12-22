@@ -1,0 +1,13 @@
+# Jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+.virtual_documents/
+
+# Raw data (too large for GitHub; see README for the download links)
+data/
+*.csv
+*.zip
+
+# Python
+__pycache__/
+.venv/
